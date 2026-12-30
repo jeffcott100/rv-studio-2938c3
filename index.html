@@ -11,7 +11,7 @@ html{font-size:17.5px;scroll-behavior:smooth;scroll-padding-top:4.5rem}
 h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15;text-wrap:balance;margin:0 0 .5em}p{text-wrap:pretty}
 a{color:inherit}img{display:block;width:100%}svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 nav{position:fixed;top:0;width:100%;display:flex;align-items:center;gap:1.8rem;padding:.8rem 6vw;z-index:9;transition:.3s}
-nav.s,nav.o{background:var(--plum)}nav .logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:#fff;text-decoration:none;margin-right:auto}
+nav.s,nav.o{background:var(--plum)}nav .logo{flex:none;margin-right:auto}nav .logo img{width:17rem;height:auto}
 nav ul{display:flex;gap:1.8rem;list-style:none;margin:0;padding:0}nav ul a{color:#fff;text-decoration:none;font-size:.85rem;letter-spacing:.13em;text-transform:uppercase;padding:.4rem 0;border-bottom:2px solid transparent;transition:.2s}
 nav ul a:hover,nav ul a:focus-visible{color:#ffd76e;border-color:#ffd76e}
 #mb{display:none;background:none;border:0;color:#fff;font-size:1.6rem;padding:0 .2rem}
@@ -42,12 +42,13 @@ fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;flex-wrap:wrap;gap
 .vn li{transition:transform .25s,box-shadow .25s,border-color .25s}@media(hover:hover){.vn li:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 14px 30px rgba(59,26,54,.18);border-color:var(--gold)}}@media(prefers-reduced-motion:reduce){.vn li{transition:none}}
 @media(min-width:801px){.vn{grid-template-columns:repeat(40,1fr);column-gap:0;row-gap:1rem;margin-inline:-.5rem!important}.vn li{grid-column:span 10;margin:0 .5rem}.vn li:nth-child(n+13){grid-column:span 8}}
 @media(max-width:1050px){.split{grid-template-columns:1fr}.props img{flex:none;height:auto;aspect-ratio:5/4}}
-@media(max-width:800px){html{font-size:17px}nav{gap:.8rem;padding:.7rem 5vw}nav .logo{font-size:1.25rem}nav .btn{padding:.4rem .9rem;font-size:.75rem}#mb{display:block}
+@media(max-width:1060px){nav,nav ul{gap:1rem}nav .logo img{width:11.5rem}nav ul a{letter-spacing:.06em;white-space:nowrap}}
+@media(max-width:800px){html{font-size:17px}nav{gap:.8rem;padding:.7rem 5vw}nav .logo img{width:min(17rem,calc(90vw - 172px))}nav .btn{padding:.4rem .9rem;font-size:.75rem}#mb{display:block}
 nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:var(--plum);flex-direction:column;gap:1rem;padding:1.2rem 6vw 1.6rem}nav ul.o{display:flex}
 .vn{grid-template-columns:1fr 1fr}.vids{grid-template-columns:1fr}.shots{gap:.6rem;grid-template-columns:1.192fr 1.5fr}.shots img:first-child{grid-column:span 2}.ph img{position:static;height:auto;aspect-ratio:4/5}.two,.split,.book,.how{grid-template-columns:1fr;gap:2.2rem}.props img{flex:none;height:auto;aspect-ratio:5/4}section{padding:4rem 6vw}}
 @media(max-width:480px){.frow{grid-template-columns:1fr}}
 </style></head><body>
-<nav id="n"><a class="logo" href="#">VeronicaBelly.Dance</a>
+<nav id="n"><a class="logo" href="#"><img src="logo.webp" width="1124" height="192" alt="VeronicaBelly.Dance"></a>
 <ul id="m"><li><a href="#about">About</a></li><li><a href="#events">Events</a></li><li><a href="#venues">Venues</a></li><li><a href="#how">How it works</a></li></ul>
 <a class="btn" href="#contact">Book now</a><button id="mb" aria-label="Menu">☰</button></nav>
 <header class="hero"><div><p class="eyebrow" style="text-wrap:balance">Professional Bellydance Performer</p><h1>Bring your celebration to&nbsp;life</h1>
