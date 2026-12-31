@@ -112,7 +112,7 @@ const s=p.matches?'hero-video-phone.mp4':'hero-video.mp4';if(v.getAttribute('src
 <img src="fire.jpg" style="aspect-ratio:4/5;object-fit:cover;object-position:50% 0" alt="Veronica dancing in blue with a fire palm" loading="lazy"></div></section>
 <section id="contact"><div class="in two book"><div class="ph"><img src="fountain.jpg" alt="Veronica in a gold headpiece and black costume in front of fountains" loading="lazy"></div><div><p class="eyebrow">Booking inquiry</p><h2>Let’s plan your&nbsp;event</h2>
 <p>Share a few details and I will get back to you with availability and a&nbsp;quote.</p>
-<form id="f"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><input type="hidden" name="_subject" value="New booking inquiry from your website">
+<form id="f"><input type="hidden" name="access_key" value="d01a925c-40d7-42f2-8e9b-bde5fe3eebfc"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off"><input type="hidden" name="subject" value="New booking inquiry from your website"><input type="hidden" name="from_name" value="VeronicaBelly.Dance">
 <div class="frow"><label>Name<input name="Name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label></div>
 <div class="frow"><label>Phone<input type="tel" name="Phone" autocomplete="tel"></label><label>Event type<select name="Event type" required><option value="">Choose one</option><option>Wedding</option><option>Birthday</option><option>Nightclub or lounge</option><option>Private party</option><option>Corporate or cultural event</option><option>Other</option></select></label></div>
 <div class="frow"><label>Event date<input type="date" name="Event date"></label><label>Show length<select name="Show length"><option>20 minutes</option><option>30 minutes</option><option>Not sure yet</option></select></label></div>
@@ -124,7 +124,7 @@ const s=p.matches?'hero-video-phone.mp4':'hero-video.mp4';if(v.getAttribute('src
 <script>const $=i=>document.getElementById(i),n=$('n'),m=$('m'),f=$('f'),fs=$('fs');addEventListener('scroll',()=>n.classList.toggle('s',scrollY>40));
 $('mb').onclick=()=>n.classList.toggle('o',m.classList.toggle('o'));m.querySelectorAll('a').forEach(a=>a.onclick=()=>{m.classList.remove('o');n.classList.remove('o')});
 f.onsubmit=async e=>{e.preventDefault();const b=f.querySelector('button'),d=new FormData(f);d.set('Props',d.getAll('Props').join(', ')||'None selected');b.disabled=true;fs.textContent='Sending...';
-try{const r=await fetch('https://formsubmit.co/ajax/veronicacott84@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();
 if(!r.ok||String(j.success)!=='true')throw 0;f.innerHTML='<p>Thank you! Your inquiry was sent, and I will be in touch soon.</p>'}
 catch(_){b.disabled=false;fs.innerHTML='That did not go through. Please email <a href="mailto:veronicacott84@gmail.com">veronicacott84@gmail.com</a>.'}};</script>
 </body></html>
